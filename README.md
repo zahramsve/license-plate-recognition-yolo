@@ -76,5 +76,5 @@ number_detector = YOLO("models/yolo8_number_detection_30_float32.tflite")
 Python · Ultralytics YOLO (v5, v8) · PyTorch · OpenCV · TensorFlow Lite · Raspberry Pi
 
 ## Author
-
+**Hamid Reza Afraz** — [GitHub](https://github.com/hamidrezaafraz)
 **Zahra Sadat Moosavi** — [GitHub](https://github.com/zahramsve)
